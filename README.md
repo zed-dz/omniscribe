@@ -1,3 +1,5 @@
+<a href="https://aminehammou.dev/tools.html"><img src="assets/header.png" width="100%" alt="OmniScribe. Scans, PDFs and voice notes become text, flashcards and quizzes in Arabic, English and French."></a>
+
 # OmniScribe
 
 **Turn a scan, a PDF or a voice note into text, flashcards, a quiz and a summary.**
@@ -175,4 +177,4 @@ stack including the chained pipeline and download-path security.
 [MIT](LICENSE) for the code in this repo. The Amiri fonts are under the [SIL Open Font License](fonts/OFL.txt).
 The full install also pulls in PyMuPDF, which is AGPL. Read [THIRD_PARTY.md](THIRD_PARTY.md) before you host or sell a copy.
 
-Made by Amine Hammou. More tools: https://aminehammou.vercel.app/tools.html
+Made by [Amine Hammou](https://aminehammou.dev), a misfit, and proud of it. More free tools: [aminehammou.dev/tools](https://aminehammou.dev/tools.html)
